@@ -1,0 +1,11 @@
+# Default owner for everything
+* @wains-photos
+
+# Go code (adjust if your repo uses different directories)
+cmd/** @wains-photos
+internal/** @wains-photos
+pkg/** @wains-photos
+
+# Tooling
+scripts/** @wains-photos
+.github/** @wains-photos
